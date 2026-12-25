@@ -1,8 +1,9 @@
 body,div,h1,h2,h3,h4,h5,p,ul,li {margin:0;padding:0;font-weight:normal;list-style:none;}
 html {-webkit-text-size-adjust:100%;}
 @font-face {
-  font-family: 'JETBRAINS FONT MONO' ;
-  src: url(../font/JETBRAINS\ MONO\ MEDIUM\ NERD\ FONT\ COMPLETE\ MONO.TTF);
+  font-family: 'JETBRAINS FONT MONO';
+  src: url(../font/jetbrains-mono-medium-nerd.woff2) format('woff2');
+  font-display: swap;
 }
 html,body {-webkit-tap-highlight-color:rgba(0,0,0,0);-webkit-font-smoothing:antialiased;background:#fff;}
 body {font-family:'PingFang SC','Hiragino Sans GB','Microsoft Yahei','WenQuanYi Micro Hei',sans-serif;font-size:14px;position:relative;overflow-x:hidden;}
@@ -21,8 +22,8 @@ body.loading:before {display:block;}
 body.loading #container,body.loading #single,body.loading .nav {opacity:0;}
 html.loading,body.loading {height:100%;overflow:hidden;}
 a,a:hover {text-decoration:none;}
-/* img {display:block;max-width:100%;height:auto;} */
 img {display:block;height:auto;}
+.content img {max-width:100%;height:auto;}
 audio {display:none;visibility:hidden;opacity:0;width:0;height:0;}
 #screen {position:relative;}
 #mark {width:100%;height:560px;overflow:hidden;}
